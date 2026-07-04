@@ -266,7 +266,7 @@ export default function Home() {
 
           <div className="mt-12 text-center">
             <a
-              href="https://maps.app.goo.gl/abSiSFTp3mH3eWjk8"
+              href="https://www.google.com/search?sca_esv=0f043193d24615f2&sxsrf=APpeQnuyF2wP-Nov5rlEzUIecpkahwrUKw:1783201147520&q=mr+gym+multan&si=APenkKn5T4YN59srr511wD6k6Pufj9DEzRUvB1XJSwUeeT5afqSdLfG3PvZumFIELxl08GSzRBT1z-bf5AqvB7AV4bP7Sk76cGhcB16CeI-T1xnT_o_RFBg2NChO4Pkvf0UpTIdFHKIw&sa=X&sqi=2&ved=2ahUKEwiz4df3_bmVAxV5TaQEHYsOBrEQrrQLegQILhAA&biw=1280&bih=907&dpr=1&zx=1783201177420"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-accent px-8 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-accent-soft"
